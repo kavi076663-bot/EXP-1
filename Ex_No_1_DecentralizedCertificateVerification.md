@@ -39,5 +39,8 @@ High-Level Overview:
 ● Enables quick verification by employers or other institutions.
 ● Shows how blockchain can be used in education and credential verification.
 ```
+# OUTPUT:
+<img width="1522" height="782" alt="image" src="https://github.com/user-attachments/assets/1bd5f0c6-5777-4927-a620-a771544abad9" />
+
 # Result:
 
